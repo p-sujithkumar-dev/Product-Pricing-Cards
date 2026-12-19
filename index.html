@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Simple, flexible plans for teams of every size. Choose the right plan for your workflow.">
+  <title>Plans & Pricing — Northstar</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <script src="https://kit.fontawesome.com/0db88a9e7d.js" crossorigin="anonymous"></script>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css" integrity="sha512-Evv84Mr4kqVGRNSgIGL/F/aIDqQb7xQ2vcrdIwxfjThSH8CSB8v1Q8v1Q8v1Q8v1Q8v1Q8v1Q8v1Q8v1Q8v1Q==" crossorigin="anonymous" referrerpolicy="no-referrer">
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <header class="site-header">
+    <a class="brand" href="#" aria-label="Northstar home">
+      <span class="brand-mark" aria-hidden="true"><i class="fa-solid fa-compass"></i></span>
+      <span>northstar<span class="brand-dot">.</span></span>
+    </a>
+    <nav class="top-nav" aria-label="Main navigation">
+      <a href="#features">Why Northstar</a>
+      <a href="#pricing" class="nav-active">Pricing</a>
+      <a href="#faq">FAQ</a>
+    </nav>
+    <a class="header-cta" href="#pricing">Get started <i class="fa-solid fa-arrow-up-right-from-square" aria-hidden="true"></i></a>
+  </header>
+
+  <main>
+    <section class="hero" id="pricing">
+      <div class="eyebrow"><span class="eyebrow-line"></span> SIMPLE, TRANSPARENT PRICING</div>
+      <h1>Make room for<br><span>great work.</span></h1>
+      <p class="hero-copy">Everything your team needs to move from busywork to brilliant work. Choose a plan that grows with you.</p>
+
+      <div class="billing-wrap" aria-label="Billing period">
+        <div class="billing-switch" role="group" aria-label="Choose billing period">
+          <button class="billing-btn active" id="monthly" type="button" aria-pressed="true">Monthly</button>
+          <button class="billing-btn" id="yearly" type="button" aria-pressed="false">Yearly <span class="save-pill">Save 20%</span></button>
+        </div>
+        <span class="billing-note">No hidden fees. Cancel anytime.</span>
+      </div>
+    </section>
+
+    <section class="pricing-grid" aria-label="Pricing plans">
+      <article class="pricing-card">
+        <div class="card-top">
+          <div class="plan-icon starter-icon" aria-hidden="true"><i class="fa-regular fa-circle"></i></div>
+          <h2>Starter</h2>
+          <p class="plan-description">A clear starting point for solo makers and small projects.</p>
+        </div>
+        <div class="price-block">
+          <div class="price-line"><span class="currency">₹</span><span class="price" data-monthly="499" data-yearly="4790">499</span></div>
+          <span class="unit">per month</span>
+          <p class="billing-detail">Billed monthly</p>
+        </div>
+        <a class="plan-button button-light" href="mailto:hello@northstar.example?subject=Starter%20plan">Choose Starter <i class="fa-solid fa-arrow-right" aria-hidden="true"></i></a>
+        <div class="feature-divider"></div>
+        <p class="feature-heading">WHAT'S INCLUDED</p>
+        <ul class="feature-list">
+          <li><span class="check"><i class="fa-solid fa-check" aria-hidden="true"></i></span> Up to 3 projects</li>
+          <li><span class="check"><i class="fa-solid fa-check" aria-hidden="true"></i></span> 2 team members</li>
+          <li><span class="check"><i class="fa-solid fa-check" aria-hidden="true"></i></span> Basic analytics</li>
+          <li><span class="check"><i class="fa-solid fa-check" aria-hidden="true"></i></span> 5 GB secure storage</li>
+          <li><span class="check"><i class="fa-solid fa-check" aria-hidden="true"></i></span> Email support</li>
+        </ul>
+      </article>
+
+      <article class="pricing-card popular-card">
+        <div class="popular-ribbon">MOST POPULAR</div>
+        <div class="card-top">
+          <div class="plan-icon pro-icon" aria-hidden="true"><i class="fa-solid fa-wand-magic-sparkles"></i></div>
+          <h2>Pro</h2>
+          <p class="plan-description">For growing teams ready to do their best work together.</p>
+        </div>
+        <div class="price-block">
+          <div class="price-line"><span class="currency">₹</span><span class="price" data-monthly="999" data-yearly="9590">999</span></div>
+          <span class="unit">per month</span>
+          <p class="billing-detail">Billed monthly</p>
+        </div>
+        <a class="plan-button button-primary" href="mailto:hello@northstar.example?subject=Pro%20plan">Choose Pro <i class="fa-solid fa-arrow-right" aria-hidden="true"></i></a>
+        <div class="feature-divider"></div>
+        <p class="feature-heading">EVERYTHING IN STARTER, PLUS</p>
+        <ul class="feature-list">
+          <li><span class="check"><i class="fa-solid fa-check" aria-hidden="true"></i></span> Unlimited projects</li>
+          <li><span class="check"><i class="fa-solid fa-check" aria-hidden="true"></i></span> Up to 10 team members</li>
+          <li><span class="check"><i class="fa-solid fa-check" aria-hidden="true"></i></span> Advanced analytics</li>
+          <li><span class="check"><i class="fa-solid fa-check" aria-hidden="true"></i></span> 100 GB secure storage</li>
+          <li><span class="check"><i class="fa-solid fa-check" aria-hidden="true"></i></span> Priority support</li>
+        </ul>
+      </article>
+
+      <article class="pricing-card">
+        <div class="card-top">
+          <div class="plan-icon team-icon" aria-hidden="true"><i class="fa-solid fa-people-group"></i></div>
+          <h2>Team</h2>
+          <p class="plan-description">More control and flexibility for ambitious organisations.</p>
+        </div>
+        <div class="price-block">
+          <div class="price-line"><span class="currency">₹</span><span class="price" data-monthly="1999" data-yearly="19190">1999</span></div>
+          <span class="unit">per month</span>
+          <p class="billing-detail">Billed monthly</p>
+        </div>
+        <a class="plan-button button-light" href="mailto:hello@northstar.example?subject=Team%20plan">Choose Team <i class="fa-solid fa-arrow-right" aria-hidden="true"></i></a>
+        <div class="feature-divider"></div>
+        <p class="feature-heading">EVERYTHING IN PRO, PLUS</p>
+        <ul class="feature-list">
+          <li><span class="check"><i class="fa-solid fa-check" aria-hidden="true"></i></span> Unlimited team members</li>
+          <li><span class="check"><i class="fa-solid fa-check" aria-hidden="true"></i></span> Custom team workspaces</li>
+          <li><span class="check"><i class="fa-solid fa-check" aria-hidden="true"></i></span> Advanced permissions</li>
+          <li><span class="check"><i class="fa-solid fa-check" aria-hidden="true"></i></span> 1 TB secure storage</li>
+          <li><span class="check"><i class="fa-solid fa-check" aria-hidden="true"></i></span> Dedicated account support</li>
+        </ul>
+      </article>
+    </section>
+
+    <section class="trust-strip" id="features">
+      <div class="trust-item"><span class="trust-symbol"><i class="fa-regular fa-gem" aria-hidden="true"></i></span><span><strong>Built for focus</strong><small>Less clutter, more clarity.</small></span></div>
+      <div class="trust-item"><span class="trust-symbol"><i class="fa-solid fa-chart-line" aria-hidden="true"></i></span><span><strong>Made to scale</strong><small>Plans that grow with you.</small></span></div>
+      <div class="trust-item"><span class="trust-symbol"><i class="fa-solid fa-headset" aria-hidden="true"></i></span><span><strong>Here to help</strong><small>Real people, real support.</small></span></div>
+    </section>
+
+    <section class="faq" id="faq">
+      <p class="eyebrow">GOOD TO KNOW</p>
+      <h2>Questions, answered.</h2>
+      <p>Need help choosing? Start with Starter and upgrade whenever you're ready.</p>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <a class="brand footer-brand" href="#"><span class="brand-mark" aria-hidden="true"><i class="fa-solid fa-compass"></i></span><span>northstar<span class="brand-dot">.</span></span></a>
+    <span>© 2026 Northstar. Demo pricing for Project 03.</span>
+    <a href="#pricing">Back to pricing <i class="fa-solid fa-arrow-up" aria-hidden="true"></i></a>
+  </footer>
+</body>
+</html>
