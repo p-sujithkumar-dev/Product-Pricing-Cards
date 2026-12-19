@@ -1,4 +1,4 @@
-# Project 03 — Responsive Product Pricing Cards
+ # Project 03 — Responsive Product Pricing Cards
 
 A responsive SaaS pricing section built with HTML, CSS and vanilla JavaScript.
 
@@ -6,8 +6,7 @@ A responsive SaaS pricing section built with HTML, CSS and vanilla JavaScript.
 1. Extract the project ZIP.
 2. Open the folder in VS Code.
 3. Open `index.html` with Live Server (or open it directly in a browser).
-4. Test the Monthly and Yearly buttons and resize the browser.
-
+4. Test the Monthly and Yearly buttons and resize the browse
 ## Project files
 - `index.html` — semantic page structure and plan data attributes.
 - `style.css` — responsive CSS Grid layout, card styling, hover effects and reduced-motion support.
